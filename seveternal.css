@@ -1,0 +1,48 @@
+body{
+background:url(images/sevback2.png);
+background-size: 20%;
+display:flex;
+flex-direction:column;
+align-items:center;
+
+#title{
+    background-color:rgb(254, 254, 254);
+    color:rgb(255, 255, 255);
+    text-shadow: -2px 2px black;
+    padding:10px;
+    border-style: outset;
+    border-color: rgb(114, 4, 4);
+    border-width:5px;
+    margin-bottom: 20px;
+    width: 700px;
+
+}
+#desc{
+    background-color:black;
+    padding:10px;
+    font-weight: bolder;
+    color:white;
+    border-style:solid;
+    border-color:red;
+    width:800px
+}
+#hub{
+    flex-wrap: nowrap;
+}
+table, td, tr{
+  h4{
+    margin-left:10px;
+  }
+}
+
+.comment{
+  margin-top: -10px;
+}
+.date{
+  font-size:13px;
+  white-space: pre;
+  color:#ba4848;
+  margin-top:-10px;
+  margin-left: 5px;
+};
+}

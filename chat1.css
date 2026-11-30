@@ -1,0 +1,42 @@
+body{
+background-color:rgb(58, 58, 58);
+font-family:Arial, Helvetica, sans-serif;
+body.chat2{
+    background-image: url("images/warp.gif");
+}
+
+#chatbox{
+    margin-top: 30px;
+    margin-left:30px;
+    max-width: 1200px;
+    padding:20px;
+    background-color:gainsboro;
+    border-style:outset;
+    border-color:rgb(160, 160, 160);
+    border-width:5px
+};
+#convo{
+    border-style:inset;
+    border-width:5px;
+    background-color:white;
+    padding:10px;
+};
+table, th, td{
+    padding:10px
+};
+.ximena{
+    h5{
+        color:blue;
+    }
+    background-color:rgb(220, 220, 220);
+
+};
+
+.odelia{   
+    h5{
+        color:red;
+    }
+    background-color:rgb(241, 241, 241);
+};
+
+}

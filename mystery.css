@@ -1,0 +1,22 @@
+body{
+background:url(images/evilsun.png);
+background-size: 5%;
+display: flex;
+justify-content: center;
+align-items: center;
+
+div{
+    background-color:black;
+    color:red;
+    border-style:solid;
+    padding:20px;
+    
+}
+
+#sun{
+    width:70px;
+    margin-top: 650px;
+    margin-left: 560px;
+}
+
+}
