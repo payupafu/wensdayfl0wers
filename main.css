@@ -17,6 +17,15 @@ align-items:center;
     border-color:white;
 
 }
+a{
+    color:blue;
+}
+.del{
+    padding: 10px;
+    background-color: red;
+    border-style: solid;
+    border-color: white;
+}
 .post {
     
     color:#380567;

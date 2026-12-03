@@ -1,0 +1,42 @@
+body{
+background-image: url(images/lights2.png);
+font-family:Arial, Helvetica, sans-serif;
+
+
+#chatbox{
+    margin-top: 50px;
+    margin-left:-100px;
+    max-width: 800px;
+    padding:10px;
+};
+#convo{
+    color:white;
+    border-style:inset;
+    border-color: rgb(70, 70, 70);
+    border-width:5px;
+    background-color:rgb(0, 0, 0);
+    padding:10px;
+};
+table, th, td{
+    width: 1200px;
+    padding:10px
+};
+.ximena{
+    h5{
+        color:rgb(11, 156, 55);
+    }
+    background-color:rgb(255, 255, 255);
+    color:black
+
+};
+#discon{
+    margin-left: 200px;
+}
+.odelia{   
+    h5{
+        color:rgb(120, 0, 200);
+    }
+    background-color:rgb(13, 13, 13);
+};
+
+}

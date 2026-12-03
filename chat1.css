@@ -1,5 +1,4 @@
 body{
-background-color:rgb(58, 58, 58);
 font-family:Arial, Helvetica, sans-serif;
 body.chat2{
     background-image: url("images/warp.gif");
@@ -10,9 +9,8 @@ body.chat2{
     margin-left:30px;
     max-width: 1200px;
     padding:20px;
-    background-color:gainsboro;
-    border-style:outset;
-    border-color:rgb(160, 160, 160);
+    background-color:rgb(255, 255, 255);
+
     border-width:5px
 };
 #convo{

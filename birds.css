@@ -1,0 +1,12 @@
+body{
+    background: url(images/magpie.png);
+    color:blue;
+    font-size: xx-large;
+    text-shadow: aqua 2px 2px;
+    margin-left: -50px;
+    margin-top: 200px;
+    letter-spacing: 5px;
+    img{
+        margin-left: 200px;
+    }
+}

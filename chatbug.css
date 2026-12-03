@@ -1,0 +1,10 @@
+body{
+    background:url(images/sevpfp.png);
+    background-size: 10%;
+    color:white;
+    margin-left: 100px;
+    font-size: larger;
+    a{
+        color: rgb(252, 193, 115);
+    }
+}
