@@ -1,16 +1,15 @@
 body{
 font-family:Arial, Helvetica, sans-serif;
-body.chat2{
-    background-image: url("images/warp.gif");
-}
+background-color:grey;
 
 #chatbox{
     margin-top: 30px;
     margin-left:30px;
     max-width: 1200px;
     padding:20px;
-    background-color:rgb(255, 255, 255);
-
+    background-color:rgb(227, 227, 227);
+    border-style:outset;
+    border-color:grey;
     border-width:5px
 };
 #convo{

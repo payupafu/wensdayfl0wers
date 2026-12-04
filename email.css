@@ -15,6 +15,11 @@ display: grid;
   padding: 5px;
 }
 
+#sun{
+    margin-top:-150px;
+    margin-left: 100px;
+}
+
 
 .container div.header{
     grid-area: header;
